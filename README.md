@@ -10,7 +10,7 @@ I focus on clear, accurate dashboards with a small number of useful KPIs, and I 
 
 | # | Project | What it covers | Status |
 |---|---|---|---|
-| 01 | [Delivery & Logistics Dashboard](01-delivery-logistics) | On-time delivery %, late delivery %, average delivery time, cancellation rate, and late-delivery trends from 99K Olist orders | Complete |
+| 01 | [Delivery & Logistics Dashboard](01-delivery-logistics-dashboard) | On-time delivery %, late delivery %, average delivery time, cancellation rate, and late-delivery trends from 99K Olist orders | Complete |
 | 02 | [Sales Dashboard](02-Sales-Dashboard) | Revenue, profit, categories, regions, and year-over-year trends | Planned |
 | 03 | Olist Multi-Table Model | Relationships between customers, orders, and sellers; late deliveries by state | Planned |
 | 04 | Live-Refresh Demo | A dashboard connected to an Excel file on OneDrive with scheduled refresh | Planned |
