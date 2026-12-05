@@ -331,10 +331,4 @@ If I continue this project, I would:
 
 Dataset: **Brazilian E-Commerce Public Dataset by Olist**, available on Kaggle. Please check the dataset's page for its license and terms of use before reusing the data.
 
-## Screenshots
-
-*(Add your dashboard screenshot here, for example `![Dashboard](images/dashboard.png)`)*
-
----
-
 *Built as a learning project. Feedback and suggestions are welcome.*
